@@ -6,6 +6,8 @@ A Dynamic Island-inspired menu bar app for macOS, built with Swift and SwiftUI.
 Island wraps the camera notch in a glass surface that expands on hover to show
 playback controls and timers.
 
+![Island expanded: Now Playing and Timer](Docs/screenshot.png)
+
 **Current version:** 0.3.0 · **Milestone tag:** `v0.3-multimodule`
 
 ## Features
